@@ -1,4 +1,26 @@
 {
   "name": "se-dom-to-svg",
+  "version": "0.1.0",
+  "main": "./dist/se-dom-to-svg.umd.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "module": "./dist/se-dom-to-svg.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/se-dom-to-svg.es.js",
+      "require": "./dist/se-dom-to-svg.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "dom-to-svg": "^0.12.2",
+    "vite": "^5.0.0"
+  },
+  "license": "MIT",
   "packageManager": "yarn@4.9.1"
 }
